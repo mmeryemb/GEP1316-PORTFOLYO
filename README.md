@@ -23,3 +23,7 @@ Bu derste Python programlamanın temellerini öğrenmek, yapay zekâ araçların
 ## Faydalı Bağlantı
 
 - [Python Resmî Dokümantasyonu](https://docs.python.org/3/)
+
+## Program Çıktısı
+
+Programı çalıştırdıktan sonra aldığın gerçek terminal ekran görüntüsünü `ekran-goruntusu.png` adıyla bu depoya ekle.
